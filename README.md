@@ -1,11 +1,20 @@
-How to run locally:
+# DAEDALUS Dynamics Website
 
-1. Open `index.html` directly in your browser (double-click) OR serve the folder with a static server.
+This website was created for the Expert in Teams class at the University of
+Southern Denmark (SDU). It presents the DAEDALUS Dynamics project: a
+3D-printed, servo-actuated prosthetic hand.
 
-PowerShell (serve with Python):
+The site includes an embedded 3D model viewer, assembly instructions, project
+knowledge, and contact information. It is a class project and project showcase.
+
+## Run locally
+
+Open `index.html` in a browser, or serve the project folder with a local static
+server. For example, with Python:
 
 ```powershell
 python -m http.server 8000
-# then open http://localhost:8000 in your browser
 ```
+
+Then visit <http://localhost:8000>.
 
